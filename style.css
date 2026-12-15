@@ -3,20 +3,20 @@
    =========================== */
 
 :root {
-    --dark-bg: #1a1a1a;
-    --container-bg: #2a2a2a;
-    --display-bg: #3a3a3a;
-    --number-btn: #4a4a4a;
-    --operator-btn-dark: #0066cc;
-    --operator-btn-light: #0088ff;
-    --operator-btn-medium: #0077dd;
-    --function-btn: #0055bb;
-    --function-btn-light: #0066cc;
-    --equal-btn: #33cc33;
-    --equal-btn-light: #66ff66;
+    --dark-bg: #111827;
+    --container-bg: #1f2937;
+    --display-bg: #111827;
+    --number-btn: #374151;
+    --operator-btn-dark: #b45309;
+    --operator-btn-light: #d97706;
+    --operator-btn-medium: #c2610a;
+    --function-btn: #4b5563;
+    --function-btn-light: #6b7280;
+    --equal-btn: #2563eb;
+    --equal-btn-light: #3b82f6;
     --text-white: #ffffff;
-    --text-result: #33cc33;
-    --text-secondary: #cccccc;
+    --text-result: #f8fafc;
+    --text-secondary: #94a3b8;
     --shadow-color: rgba(0, 0, 0, 0.5);
     --transition: all 0.3s ease;
 }
@@ -37,7 +37,7 @@ html {
 }
 
 body {
-    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%);
+    background: linear-gradient(135deg, #0b1120 0%, #111827 50%, #0b1120 100%);
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     min-height: 100vh;
     height: 100vh;
@@ -167,7 +167,7 @@ body {
 }
 
 .btn-number:hover {
-    background-color: #555555;
+    background-color: #4b5563;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7),
         inset 0 2px 5px rgba(255, 255, 255, 0.12);
     transform: translateY(-2px);
@@ -179,63 +179,63 @@ body {
         inset 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 
-/* Operator Buttons (Blue Teal) */
+/* Operator Buttons */
 .btn-operator {
-    background: linear-gradient(145deg, #0066cc, #0088ff);
-    box-shadow: 0 6px 20px rgba(0, 102, 204, 0.4),
+    background: linear-gradient(145deg, var(--operator-btn-dark), var(--operator-btn-light));
+    box-shadow: 0 6px 20px rgba(180, 83, 9, 0.35),
         inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
 .btn-operator:hover {
-    background: linear-gradient(145deg, #0077dd, #00aaff);
-    box-shadow: 0 8px 25px rgba(0, 102, 204, 0.6),
+    background: linear-gradient(145deg, var(--operator-btn-medium), #e78612);
+    box-shadow: 0 8px 25px rgba(180, 83, 9, 0.5),
         inset 0 2px 5px rgba(255, 255, 255, 0.15);
     transform: translateY(-2px);
 }
 
 .btn-operator:active {
     transform: translateY(0);
-    box-shadow: 0 3px 10px rgba(0, 102, 204, 0.4),
+    box-shadow: 0 3px 10px rgba(180, 83, 9, 0.35),
         inset 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
-/* Function Button (AC - Bright Blue) */
+/* Function Button */
 .btn-function {
-    background: linear-gradient(145deg, #0055bb, #0066cc);
-    box-shadow: 0 6px 20px rgba(0, 85, 187, 0.4),
+    background: linear-gradient(145deg, var(--function-btn), var(--function-btn-light));
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.35),
         inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
 .btn-function:hover {
-    background: linear-gradient(145deg, #0066cc, #0077dd);
-    box-shadow: 0 8px 25px rgba(0, 85, 187, 0.6),
+    background: linear-gradient(145deg, #596579, #7b8494);
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.5),
         inset 0 2px 5px rgba(255, 255, 255, 0.15);
     transform: translateY(-2px);
 }
 
 .btn-function:active {
     transform: translateY(0);
-    box-shadow: 0 3px 10px rgba(0, 85, 187, 0.4),
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.35),
         inset 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
-/* Equal Button (Bright Green) */
+/* Equal Button */
 .btn-equal {
-    background: linear-gradient(145deg, #33cc33, #66ff66);
-    box-shadow: 0 6px 20px rgba(51, 204, 51, 0.5),
+    background: linear-gradient(145deg, var(--equal-btn), var(--equal-btn-light));
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.45),
         inset 0 1px 0 rgba(255, 255, 255, 0.15);
 }
 
 .btn-equal:hover {
-    background: linear-gradient(145deg, #44dd44, #77ff77);
-    box-shadow: 0 8px 25px rgba(51, 204, 51, 0.7),
+    background: linear-gradient(145deg, #1d4ed8, #60a5fa);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.6),
         inset 0 2px 5px rgba(255, 255, 255, 0.2);
     transform: translateY(-2px);
 }
 
 .btn-equal:active {
     transform: translateY(0);
-    box-shadow: 0 3px 10px rgba(51, 204, 51, 0.5),
+    box-shadow: 0 3px 10px rgba(37, 99, 235, 0.45),
         inset 0 1px 3px rgba(0, 0, 0, 0.3);
 }
 
