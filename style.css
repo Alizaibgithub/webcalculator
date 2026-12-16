@@ -131,7 +131,7 @@ body {
 
 .buttons-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: clamp(8px, 2vw, 12px);
     flex-grow: 1;
     max-height: calc(100vh - 200px);
@@ -151,7 +151,8 @@ body {
     justify-content: center;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
     user-select: none;
-    min-height: clamp(50px, 10vw, 70px);
+    width: 100%;
+    min-height: 0;
     position: relative;
 }
 
@@ -263,14 +264,6 @@ body {
         padding: 12px;
         margin-bottom: 12px;
     }
-
-    .buttons-grid {
-        gap: clamp(7px, 1.8vw, 10px);
-    }
-
-    .btn {
-        min-height: clamp(48px, 9vw, 65px);
-    }
 }
 
 /* Tablet (481px to 767px) */
@@ -285,14 +278,6 @@ body {
         padding: 13px;
         margin-bottom: 14px;
     }
-
-    .buttons-grid {
-        gap: clamp(9px, 2vw, 11px);
-    }
-
-    .btn {
-        min-height: clamp(55px, 10vw, 68px);
-    }
 }
 
 /* Small Desktop (768px to 1023px) */
@@ -306,14 +291,6 @@ body {
         gap: 8px;
         padding: 13px;
         margin-bottom: 14px;
-    }
-
-    .buttons-grid {
-        gap: clamp(10px, 2.2vw, 12px);
-    }
-
-    .btn {
-        min-height: clamp(55px, 10vw, 68px);
     }
 }
 
@@ -338,12 +315,7 @@ body {
         margin-bottom: 16px;
     }
 
-    .buttons-grid {
-        gap: 12px;
-    }
-
     .btn {
-        min-height: 70px;
         font-size: clamp(1.3rem, 3.5vw, 1.7rem);
     }
 }
@@ -359,14 +331,6 @@ body {
         gap: 10px;
         padding: 16px;
         margin-bottom: 18px;
-    }
-
-    .buttons-grid {
-        gap: 13px;
-    }
-
-    .btn {
-        min-height: 75px;
     }
 }
 
@@ -420,7 +384,6 @@ body {
     }
 
     .btn {
-        min-height: 50px;
         font-size: 1.2rem;
     }
 }
