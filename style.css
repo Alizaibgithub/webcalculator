@@ -1,17 +1,17 @@
 :root {
-    --page-bg: #08111f;
-    --shell-bg: rgba(20, 30, 48, 0.96);
-    --display-bg: #0d1727;
-    --number-btn: #26354a;
-    --number-hover: #314158;
-    --function-btn: #40516a;
-    --operator-btn: #1b6f78;
-    --operator-hover: #258590;
-    --accent: #46d2c5;
-    --accent-dark: #15988f;
+    --page-bg: #090d18;
+    --shell-bg: rgba(23, 30, 45, 0.97);
+    --display-bg: #0c1322;
+    --number-btn: #293449;
+    --number-hover: #35455f;
+    --function-btn: #414d63;
+    --operator-btn: #315f87;
+    --operator-hover: #407aa8;
+    --accent: #67a8ff;
+    --accent-dark: #3264d8;
     --text-primary: #f6f8fc;
-    --text-secondary: #91a3bc;
-    --border: rgba(255, 255, 255, 0.075);
+    --text-secondary: #9baac0;
+    --border: rgba(255, 255, 255, 0.085);
 }
 
 * {
@@ -29,8 +29,8 @@ body {
     min-height: 100dvh;
     overflow: hidden;
     background:
-        radial-gradient(circle at 18% 12%, rgba(70, 210, 197, 0.12), transparent 28rem),
-        radial-gradient(circle at 88% 88%, rgba(59, 130, 246, 0.1), transparent 24rem),
+        radial-gradient(circle at 18% 12%, rgba(103, 168, 255, 0.14), transparent 28rem),
+        radial-gradient(circle at 88% 88%, rgba(50, 100, 216, 0.12), transparent 24rem),
         var(--page-bg);
     color: var(--text-primary);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -126,25 +126,25 @@ body {
 }
 
 .btn-number {
-    background: linear-gradient(145deg, #2b3a50, var(--number-btn));
+    background: linear-gradient(145deg, #303d56, var(--number-btn));
 }
 
 .btn-function {
     color: #dce6f5;
-    background: linear-gradient(145deg, #4b5d78, var(--function-btn));
+    background: linear-gradient(145deg, #526176, var(--function-btn));
 }
 
 .btn-operator {
-    background: linear-gradient(145deg, #24818a, var(--operator-btn));
+    background: linear-gradient(145deg, #3b76a8, var(--operator-btn));
     color: #ffffff;
     font-size: clamp(1.35rem, 6vw, 1.75rem);
 }
 
 .btn-equal {
-    background: linear-gradient(145deg, #56ded2, var(--accent-dark));
-    color: #062629;
+    background: linear-gradient(145deg, #78b8ff, var(--accent-dark));
+    color: #071527;
     box-shadow:
-        0 8px 22px rgba(70, 210, 197, 0.28),
+        0 8px 22px rgba(103, 168, 255, 0.28),
         inset 0 1px 0 rgba(255, 255, 255, 0.38);
 }
 
@@ -165,7 +165,7 @@ body {
 }
 
 .btn-equal:hover {
-    background: #62e5da;
+    background: #82bcff;
 }
 
 .btn:active {
@@ -174,7 +174,7 @@ body {
 }
 
 .btn:focus-visible {
-    outline: 3px solid rgba(70, 210, 197, 0.7);
+    outline: 3px solid rgba(103, 168, 255, 0.72);
     outline-offset: 3px;
 }
 
